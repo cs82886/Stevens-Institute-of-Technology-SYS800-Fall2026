@@ -1,0 +1,486 @@
+{UTF-8}
+"P2: Applicable SBIWTP/ ITP Fee or Penalty"  = A FUNCTION OF( "P2: Dry-Weather Transboundary Flow Frequency"\
+		,"P2: Tiered SBIWTP/ITP Fee Structure Implementation")
+	~	
+	~		|
+
+"P2: BiNational Maintenance Fund Availability"  = A FUNCTION OF( "P3: Political and Funding Commitment Fullfillment"\
+		)
+	~	
+	~		|
+
+"P3: Institutional Responsiveness"  = A FUNCTION OF( "P4: Stakeholder Feedback Quality"\
+		)
+	~	
+	~		|
+
+"P3: New Project Identification"  = A FUNCTION OF( "P3: Technical Workgroup Effectiveness"\
+		)
+	~	
+	~		|
+
+"P2: BTC Spill and Response Reporting"  = A FUNCTION OF( "P2: BiNational Technical Committee (BTC) Inspection Activity"\
+		)
+	~	
+	~		|
+
+"P2: Corrective Action Implementation"  = A FUNCTION OF( "P2: BiNational Maintenance Fund Availability"\
+		,"P2: U.S. Congressional Operations and Maintenance Funding Adequacy","P3: Corrective Action Authorization"\
+		,"P3: Insitutional Follow Through")
+	~	
+	~		|
+
+"P2: Dry-Weather Transboundary Flow Frequency"  = A FUNCTION OF( "P2: Operational Availability"\
+		,"P2: Wastewater Conveyance Effectiveness")
+	~	
+	~		|
+
+"P2: Financial Incentive for Proper Wastewater Conveyance"  = A FUNCTION OF( "P2: Applicable SBIWTP/ ITP Fee or Penalty"\
+		,"P4: Dry-Weather Flow Metric Accuracy","P4: Quarterly Dry-Weather Flow Reporting")
+	~	
+	~		|
+
+"P3: BTC Spill and Response Assessments"  = A FUNCTION OF( "P2: BTC Spill and Response Reporting"\
+		)
+	~	
+	~		|
+
+"P3: Technical Workgroup Escalation Activity"  = A FUNCTION OF( "P2: Known Unresolved Operational Deficiencies"\
+		,"P3: BTC Spill and Response Assessments","P3: Minute 328 Committment and Financial Disbursement Monitoring"\
+		,"P3: Operational Compliance Review","P3: Unresolved Institutional Barriers/ Obstacles"\
+		)
+	~	
+	~		|
+
+"P2: Known Unresolved Operational Deficiencies"  = A FUNCTION OF( "P2: Corrective Action Implementation"\
+		,"P2: Industrial Pollutant/ Contamination Entering Wastewater System","P2: Operational Deficiency Detection"\
+		)
+	~	
+	~		|
+
+"P2: Operational Availability"  = A FUNCTION OF( "P2: Corrective Action Implementation"\
+		)
+	~	
+	~		|
+
+"P2: Operational Deficiency Detection"  = A FUNCTION OF( "P2: BiNational Technical Committee (BTC) Inspection Activity"\
+		,"P2: Operational Performance Monitoring","P2: Predictive Maintenance Capability")
+	~	
+	~		|
+
+"P2: Operational Performance Monitoring"  = A FUNCTION OF( "P2: Real-Time Collection System Flow Monitoring"\
+		,"P2: Supervisory Control and Data Acquisition (SCADA) Modernization")
+	~	
+	~		|
+
+"P4: Coastal Pollution Risk Awareness"  = A FUNCTION OF( "P4: Plume Forecasting Model Capability"\
+		)
+	~	
+	~		|
+
+"P3: Public Progress Summary Prep"  = A FUNCTION OF( "P3: Minute 328 Committment and Financial Disbursement Monitoring"\
+		,"P3: Operational Compliance Review")
+	~	
+	~		|
+
+"P3: Corrective Action Authorization"  = A FUNCTION OF( "P3: Executive Oversight Intervention"\
+		,"P3: Implementation Barrier/ Obstacle Resolution","P3: Project Scope and Schedule Adjustment Authorization"\
+		)
+	~	
+	~		|
+
+"P2: Tiered SBIWTP/ITP Fee Structure Implementation"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P3: Operational Compliance Review"  = A FUNCTION OF( "P3: Technical Workgroup Effectiveness"\
+		)
+	~	
+	~		|
+
+"P2: Wastewater Conveyance Effectiveness"  = A FUNCTION OF( "P2: Financial Incentive for Proper Wastewater Conveyance"\
+		)
+	~	
+	~		|
+
+"P3: BiNational Communication Alignment"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P3: Project Scope and Schedule Adjustment Authorization"  = A FUNCTION OF( "P3: Executive Oversight Intervention"\
+		,"P3: New Project Identification")
+	~	
+	~		|
+
+"P4: Public Accountability Pressure"  = A FUNCTION OF( "P4: Coastal Pollution Risk Awareness"\
+		,"P4: Public Performance Deficiency Awareness")
+	~	
+	~		|
+
+"P3: Executive Oversight Effectiveness"  = A FUNCTION OF( "P4: Annual BiNational Leadership Meeting Effectivenss"\
+		)
+	~	
+	~		|
+
+"P3: Executive Oversight Intervention"  = A FUNCTION OF( "P3: Executive Oversight Effectiveness"\
+		,"P3: Political and Funding Commitment Fullfillment","P3: Technical Workgroup Escalation Activity"\
+		,"P4: Public Accountability Pressure")
+	~	
+	~		|
+
+"P3: Implementation Barrier/ Obstacle Resolution"  = A FUNCTION OF( "P3: Executive Oversight Intervention"\
+		)
+	~	
+	~		|
+
+"P4: Stakeholder Confidence"  = A FUNCTION OF( "P2: Operational Availability","P3: Insitutional Follow Through"\
+		)
+	~	
+	~		|
+
+"P4: Public Performance Information Availability"  = A FUNCTION OF( "P3: Public Progress Summary Prep"\
+		,"P4: Baja California's State Water Commission/ CEA Annual Water Indicators Reporting"\
+		,"P4: CESPT Monthly Effluent Reporting","P4: Dry-Weather Flow Metric Accuracy","P4: Plume Forecasting Model Capability"\
+		,"P4: Quarterly Dry-Weather Flow Reporting","P4: Routine International Boundary Water Commission (IBWC) Public Communications"\
+		)
+	~	
+	~		|
+
+"P4: Plume Forecasting Model Capability"  = A FUNCTION OF( "P4: Plume Forecasting Funding Adequacy"\
+		)
+	~	
+	~		|
+
+"P4: Public Performance Deficiency Awareness"  = A FUNCTION OF( "P2: Dry-Weather Transboundary Flow Frequency"\
+		,"P4: Public Performance Information Availability")
+	~	
+	~		|
+
+"P3: Political and Funding Commitment Fullfillment"  = A FUNCTION OF( "P3: Executive Oversight Intervention"\
+		)
+	~	
+	~		|
+
+"P4: Routine International Boundary Water Commission (IBWC) Public Communications"  =\
+		 A FUNCTION OF( "P3: BiNational Communication Alignment")
+	~	
+	~		|
+
+"P2: BiNational Pretreatment Coordination"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P2: BiNational Technical Committee (BTC) Inspection Activity"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P2: Industrial Pollutant/ Contamination Entering Wastewater System"  = A FUNCTION OF\
+		( "P2: Industrial Pretreatment Effectiveness")
+	~	
+	~		|
+
+"P2: Industrial Pretreatment Effectiveness"  = A FUNCTION OF( "P2: BiNational Pretreatment Coordination"\
+		)
+	~	
+	~		|
+
+"P2: Predictive Maintenance Capability"  = A FUNCTION OF( "P2: BiNational Maintenance Fund Availability"\
+		,"P2: U.S. Congressional Operations and Maintenance Funding Adequacy")
+	~	
+	~		|
+
+"P2: Real-Time Collection System Flow Monitoring"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P2: Supervisory Control and Data Acquisition (SCADA) Modernization"  = A FUNCTION OF\
+		( )
+	~	
+	~		|
+
+"P2: U.S. Congressional Operations and Maintenance Funding Adequacy"  = A FUNCTION OF\
+		( )
+	~	
+	~		|
+
+"P3: Insitutional Follow Through"  = A FUNCTION OF( "P3: Institutional Accountability Effectiveness"\
+		,"P3: Institutional Responsiveness")
+	~	
+	~		|
+
+"P3: Institutional Accountability Effectiveness"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P3: Minute 328 Committment and Financial Disbursement Monitoring"  = A FUNCTION OF( \
+		"P3: Technical Workgroup Effectiveness")
+	~	
+	~		|
+
+"P3: Technical Workgroup Effectiveness"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P3: Unresolved Institutional Barriers/ Obstacles"  = A FUNCTION OF( "P3: Implementation Barrier/ Obstacle Resolution"\
+		)
+	~	
+	~		|
+
+"P4: Annual BiNational Leadership Meeting Effectivenss"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P4: Baja California's State Water Commission/ CEA Annual Water Indicators Reporting"\
+		  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P4: CESPT Monthly Effluent Reporting"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P4: Constructive Stakeholder Engagement"  = A FUNCTION OF( "P4: Stakeholder Confidence"\
+		)
+	~	
+	~		|
+
+"P4: Dry-Weather Flow Metric Accuracy"  = A FUNCTION OF( "P4: Long-Term Tijuana River Monitoring Capability"\
+		)
+	~	
+	~		|
+
+"P4: Long-Term Tijuana River Monitoring Capability"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P4: Plume Forecasting Funding Adequacy"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P4: Quarterly Dry-Weather Flow Reporting"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P4: Stakeholder Feedback Quality"  = A FUNCTION OF( "P4: Constructive Stakeholder Engagement"\
+		,"P4: State of the River Forum Effectiveness")
+	~	
+	~		|
+
+"P4: State of the River Forum Effectiveness"  = A FUNCTION OF( )
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,61,2
+10,1,"P2: U.S. Congressional Operations and Maintenance Funding Adequacy",712,995,81,46,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,2,"P2: BiNational Technical Committee (BTC) Inspection Activity",546,1505,87,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,3,"P2: BTC Spill and Response Reporting",305,1560,74,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,4,"P2: BiNational Pretreatment Coordination",585,1630,53,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,5,"P2: Industrial Pretreatment Effectiveness",795,1534,51,36,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,6,"P2: Applicable SBIWTP/ ITP Fee or Penalty",1622,285,69,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,7,"P2: Financial Incentive for Proper Wastewater Conveyance",1873,426,92,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,8,"P2: BiNational Maintenance Fund Availability",440,886,69,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,9,"P2: Predictive Maintenance Capability",564,1139,51,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,10,"P2: Supervisory Control and Data Acquisition (SCADA) Modernization",211,1053,84,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,11,"P2: Real-Time Collection System Flow Monitoring",198,1263,65,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,12,"P2: Operational Performance Monitoring",421,1235,58,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,13,"P2: Operational Deficiency Detection",647,1362,75,26,3,3,0,5,-1,1,0,0,0-128-0,255-255-255,|||0-0-255,0,0,0,0,0,0
+10,14,"P2: Known Unresolved Operational Deficiencies",891,1190,56,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,15,"P2: Corrective Action Implementation",997,884,75,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,16,"P2: Operational Availability",1091,605,58,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,17,"P2: Industrial Pollutant/ Contamination Entering Wastewater System",854,1363,86,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,18,"P2: Wastewater Conveyance Effectiveness",1674,571,58,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,19,"P2: Dry-Weather Transboundary Flow Frequency",1383,432,75,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,20,1,9,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,21,2,13,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,22,4,5,0,0,43,0,0,193,0,-1--1--1,,1|(0,0)|
+1,23,5,17,0,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(0,0)|
+1,24,17,14,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,25,6,7,1,0,43,1,0,192,0,-1--1--1,,1|(1760,317)|
+1,26,18,19,1,0,45,1,1,192,0,128-0-64,|||0-0-0,1|(1537,544)|
+1,27,8,9,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,28,10,12,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,29,12,13,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,30,15,14,1,0,45,0,1,193,0,128-0-64,|||0-0-0,1|(898,1021)|
+10,31,"P3: Technical Workgroup Effectiveness",1199,1640,50,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,32,"P3: Minute 328 Committment and Financial Disbursement Monitoring",973,1556,86,46,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,33,"P3: Operational Compliance Review",1420,1554,71,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,34,"P3: New Project Identification",1786,1639,58,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,35,"P3: BiNational Communication Alignment",2682,422,59,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,36,"P3: Public Progress Summary Prep",1188,1503,70,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,37,"P3: Executive Oversight Effectiveness",1582,1080,50,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,38,"P3: Technical Workgroup Escalation Activity",1135,1352,66,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,39,"P3: Implementation Barrier/ Obstacle Resolution",1551,1272,72,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,40,"P3: Project Scope and Schedule Adjustment Authorization",1780,1252,78,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||255-0-0,0,0,0,0,0,0
+10,41,"P3: Political and Funding Commitment Fullfillment",181,877,90,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,42,"P3: Institutional Accountability Effectiveness",392,747,59,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,43,"P3: Unresolved Institutional Barriers/ Obstacles",1515,1419,78,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,44,"P3: Corrective Action Authorization",1271,915,75,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,45,"P3: Insitutional Follow Through",706,750,58,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,46,"P3: Institutional Responsiveness",392,505,60,26,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,47,31,32,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,48,"P3: Executive Oversight Intervention",1329,1138,50,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,49,39,43,1,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(1554,1351)|
+1,50,42,45,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,51,46,45,1,0,43,1,0,192,0,-1--1--1,,1|(514,657)|
+12,52,0,1358,1286,75,75,4,7,0,4,-1,1,0,0,0-0-0,0-255-128,|||0-0-0,0,0,0,0,0,0
+B5 - Institutuional Barrier Resolution
+10,53,"P4: Plume Forecasting Model Capability",2097,730,68,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,54,"P4: Plume Forecasting Funding Adequacy",2096,903,74,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,55,"P4: Long-Term Tijuana River Monitoring Capability",2449,426,81,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,56,"P4: Dry-Weather Flow Metric Accuracy",2204,426,78,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,57,"P4: Quarterly Dry-Weather Flow Reporting",2095,540,66,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,58,"P4: Annual BiNational Leadership Meeting Effectivenss",1817,965,79,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,59,"P4: State of the River Forum Effectiveness",285,334,76,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,60,"P4: Routine International Boundary Water Commission (IBWC) Public Communications",2687,632,90,46,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,61,"P4: Baja California's State Water Commission/ CEA Annual Water Indicators Reporting",2368,821,91,46,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,62,"P4: CESPT Monthly Effluent Reporting",2443,521,68,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,63,"P4: Public Performance Information Availability",2296,631,84,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,64,"P4: Public Performance Deficiency Awareness",1521,631,84,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,65,"P4: Stakeholder Feedback Quality",570,327,64,26,3,3,0,1,-1,1,0,0,255-128-128,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,66,"P4: Public Accountability Pressure",1645,821,54,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,67,"P4: Stakeholder Confidence",801,519,58,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,68,"P4: Constructive Stakeholder Engagement",797,340,60,36,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,69,"P4: Coastal Pollution Risk Awareness",1862,781,74,26,3,3,0,1,-1,1,0,0,255-128-64,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,70,55,56,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,71,60,63,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,72,64,66,1,0,43,0,0,192,0,-1--1--1,,1|(1619,702)|
+1,73,59,65,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,74,68,65,1,0,43,0,0,192,0,-1--1--1,,1|(692,309)|
+1,75,67,68,1,0,43,0,0,192,0,-1--1--1,,1|(835,439)|
+1,76,14,38,1,0,43,0,0,192,0,-1--1--1,,1|(992,1312)|
+1,77,44,15,1,0,43,0,0,193,0,-1--1--1,,1|(1142,947)|
+1,78,38,48,1,0,43,1,0,192,0,-1--1--1,,1|(1193,1230)|
+1,79,48,44,1,0,43,0,0,192,0,-1--1--1,,1|(1338,1010)|
+12,80,0,1075,1138,80,80,5,7,0,4,-1,1,0,0,0-0-0,0-255-128,|||0-0-0,0,0,0,0,0,0
+B4 - Operational Deficiency and Corrective Response
+1,81,43,38,1,0,43,1,0,192,0,-1--1--1,,1|(1327,1410)|
+1,82,48,39,1,0,0,0,0,192,0,-1--1--1,,1|(1444,1184)|
+1,83,7,18,1,0,43,0,0,192,0,-1--1--1,,1|(1805,521)|
+1,84,19,6,1,0,43,1,0,192,0,-1--1--1,,1|(1473,325)|
+12,85,0,1650,426,80,80,4,7,0,4,-1,1,0,0,0-0-0,0-255-128,|||0-0-0,0,0,0,0,0,0
+B6 - Performance Based Financial Incentive Response
+1,86,19,64,1,0,43,1,0,192,0,-1--1--1,,1|(1417,568)|
+1,87,66,48,1,0,0,0,0,192,0,-1--1--1,,1|(1533,1010)|
+1,88,15,16,1,0,43,0,0,192,0,-1--1--1,,1|(1086,756)|
+1,89,16,19,1,0,45,1,1,192,0,128-0-64,|||0-0-0,1|(1196,491)|
+12,90,0,1346,700,80,80,4,7,0,4,-1,1,0,0,0-0-0,0-255-128,|||0-0-0,0,0,0,0,0,0
+B7 - Public Transparency and Accountability Response
+1,91,65,46,1,0,0,1,0,193,0,-1--1--1,,1|(456,385)|
+1,92,45,67,1,0,0,0,0,192,0,-1--1--1,,1|(774,650)|
+12,93,0,621,495,80,80,5,7,0,4,-1,1,0,0,0-0-0,128-255-255,|||0-0-0,0,0,0,0,0,0
+R3 - Institutional Responsiveness and Stakeholder Confidence
+1,94,13,14,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,95,9,13,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,96,11,12,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,97,31,33,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,98,33,38,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,99,32,38,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,100,37,48,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,101,58,37,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,102,34,40,0,0,0,1,0,192,0,-1--1--1,,1|(0,0)|
+1,103,48,40,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,104,41,8,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,105,33,36,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,106,32,36,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,107,35,60,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,108,69,66,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,109,"P3: Project Scope and Schedule Adjustment Authorization",1192,792,82,36,8,2,0,2,-1,1,0,0,-1--1--1,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,110,109,44,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,111,"P3: Implementation Barrier/ Obstacle Resolution",1487,882,76,36,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,112,111,44,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,113,"P3: Public Progress Summary Prep",2590,763,74,26,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,114,113,63,0,0,43,0,0,193,0,-1--1--1,,1|(0,0)|
+1,115,61,63,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,116,57,63,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,117,62,63,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,118,53,63,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,119,56,63,0,0,43,0,0,193,0,-1--1--1,,1|(0,0)|
+1,120,63,64,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,121,53,69,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,122,57,7,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+10,123,"P2: Tiered SBIWTP/ITP Fee Structure Implementation",2044,286,79,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,124,123,6,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,125,45,15,1,0,43,0,0,193,0,-1--1--1,,1|(806,847)|
+1,126,16,67,1,0,43,0,0,192,0,-1--1--1,,1|(953,512)|
+12,127,0,877,675,80,80,5,7,0,4,-1,1,0,0,0-0-0,128-255-255,|||0-0-0,0,0,0,0,0,0
+R4 - Demonstrated Performance and Institutional Confidence
+1,128,1,15,0,0,43,0,0,193,0,-1--1--1,,1|(0,0)|
+1,129,8,15,0,0,43,0,0,193,0,-1--1--1,,1|(0,0)|
+1,130,54,53,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,131,2,3,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,132,"P3: BTC Spill and Response Assessments",194,1431,63,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,133,3,132,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,134,"P3: BTC Spill and Response Assessments",1615,1546,67,36,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,135,134,38,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+10,136,"P3: Executive Oversight Intervention",135,734,54,36,8,2,0,3,-1,0,0,0,128-128-128,0-0-0,|||128-128-128,0,0,0,0,0,0
+1,137,41,48,0,1,0,0,0,64,0,-1--1--1,,1|(0,0)|
+1,138,136,41,0,0,43,1,0,193,0,-1--1--1,,1|(0,0)|
+1,139,56,7,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+12,140,0,2383,1334,485,30,3,7,0,47,-1,1,0,0,255-128-64,255-128-64,Arial|18||0-0-0,0,0,0,0,0,0
+P4 = Pillar 4: Enhanced Public Communication and Transparency
+12,141,0,2383,1235,483,34,3,7,0,47,-1,1,0,0,255-0-255,255-0-255,Arial|18||255-255-255,0,0,0,0,0,0
+P3 = Pillar 3: Strengthened Governance and Accountability Trhrough a Two Tier Oversight Structure
+12,142,0,2378,1134,482,34,3,7,0,47,-1,1,0,0,0-128-0,0-128-0,Arial|18||255-255-255,0,0,0,0,0,0
+P2 = Pillar 2: A More Reliable and Modernized Operations and Maintenance Program
+1,143,31,34,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+///---\\\
+:L<%^E!@
+5:"P3: Minute 328 Committment and Financial Disbursement Monitoring"
+19:61,0
+24:0
+25:0
+26:0
+23:0
+15:0,0,0,0,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:1
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Vensim Sans|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1

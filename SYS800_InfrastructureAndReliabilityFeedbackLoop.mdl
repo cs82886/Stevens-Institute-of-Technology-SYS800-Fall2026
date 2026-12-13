@@ -1,0 +1,344 @@
+{UTF-8}
+"P1: Minute 328 Project Completion Rate"  = A FUNCTION OF( "P1: Minute 328 Funding Availability"\
+		)
+	~	
+	~		|
+
+"P2: Preventative Maintenance Effectiveness"  = A FUNCTION OF( "P2: Predictive Maintenance Capability"\
+		,"P2: Preventative Maintenance Funding Availability")
+	~	
+	~		|
+
+"P2: Emergency Repair Activity"  = A FUNCTION OF( "P2: Infrastructure Failure Frequency"\
+		)
+	~	
+	~		|
+
+"P1: Asset Management Maturity"  = A FUNCTION OF( "P1: Infrastructure Deficiency Visibility"\
+		,"P1: Knowledge of Infrastructure Condition")
+	~	
+	~		|
+
+"P1: CESPT Funding Shortfall"  = A FUNCTION OF( "P1: CESPT Operations and Maintenance Revenue Adequacy"\
+		)
+	~	
+	~		|
+
+"P1: CESPT Operations and Maintenance Revenue Adequacy"  = A FUNCTION OF( "P1: CESPT Revenue Improvement Measures"\
+		)
+	~	
+	~		|
+
+"P1: CESPT Rate Study Implementation"  = A FUNCTION OF( "P1: CESPT Funding Shortfall"\
+		)
+	~	
+	~		|
+
+"P1: CESPT Revenue Improvement Measures"  = A FUNCTION OF( "P1: Comision Estatal de Servicios Publicos de Tijuana (CESPT) Financial Needs Visibility"\
+		)
+	~	
+	~		|
+
+"P1: Comision Estatal de Servicios Publicos de Tijuana (CESPT) Financial Needs Visibility"\
+		  = A FUNCTION OF( "P1: CESPT Rate Study Implementation")
+	~	
+	~		|
+
+"P1: Data Drive Maintenance Budget Planning Adequacy"  = A FUNCTION OF( "P1: Asset Management Maturity"\
+		)
+	~	
+	~		|
+
+"P1: Effective Treatment Capacity"  = A FUNCTION OF( "P1: Nominal Treatment Capacity"\
+		,"P2: Operational Availability")
+	~	
+	~		|
+
+"P1: Gran Vision Tijuana 2020 Update Infrastructure Assessment Completeness"  = A FUNCTION OF\
+		( "P3: Technical Workgroup Effectivenss")
+	~	
+	~		|
+
+"P1: Identified Rehabilitation Needs"  = A FUNCTION OF( "P1: Infrastructure Condition"\
+		)
+	~	
+	~		|
+
+"P1: Infrastructure Condition"  = A FUNCTION OF( "P1: Infrastructure Rehabilitation Effort"\
+		,"P2: Preventative Maintenance Effectiveness")
+	~	
+	~		|
+
+"P1: Infrastructure Deficiency Visibility"  = A FUNCTION OF( "P1: Gran Vision Tijuana 2020 Update Infrastructure Assessment Completeness"\
+		)
+	~	
+	~		|
+
+"P1: Infrastructure Redundancy"  = A FUNCTION OF( "P1: South Bay International Waste Treatment Plant (SBIWTP) Modernization and Expansion"\
+		)
+	~	
+	~		|
+
+"P1: Infrastructure Rehabilitation Effort"  = A FUNCTION OF( "P1: Asset Management Maturity"\
+		,"P1: Rehabilitation Planning Activity","P1: South Bay International Waste Treatment Plant (SBIWTP) Modernization and Expansion"\
+		,"P3: Implementation Barrier/Obstacle Resolution")
+	~	
+	~		|
+
+"P1: Knowledge of Infrastructure Condition"  = A FUNCTION OF( "P2: Operational Performance Monitoring"\
+		)
+	~	
+	~		|
+
+"P1: Minute 328 Funding Availability"  = A FUNCTION OF( "P3: Funding Commitment Fullfillment"\
+		)
+	~	
+	~		|
+
+"P1: Nominal Treatment Capacity"  = A FUNCTION OF( "P1: South Bay International Waste Treatment Plant (SBIWTP) Modernization and Expansion"\
+		)
+	~	
+	~		|
+
+"P1: Outstanding Minute 328 Projects"  = A FUNCTION OF( "P1: Minute 328 Project Completion Rate"\
+		)
+	~	
+	~		|
+
+"P1: Rehabilitation Planning Activity"  = A FUNCTION OF( "P1: Identified Rehabilitation Needs"\
+		)
+	~	
+	~		|
+
+"P1: South Bay International Waste Treatment Plant (SBIWTP) Modernization and Expansion"\
+		  = A FUNCTION OF( "P1: Minute 328 Project Completion Rate")
+	~	
+	~		|
+
+"P2: Corrective Maintenance Costs"  = A FUNCTION OF( "P2: Emergency Repair Activity")
+	~	
+	~		|
+
+"P2: Infrastructure Failure Frequency"  = A FUNCTION OF( "P1: Infrastructure Condition"\
+		)
+	~	
+	~		|
+
+"P2: Operational Availability"  = A FUNCTION OF( "P1: Infrastructure Condition","P1: Infrastructure Redundancy"\
+		,"P2: Infrastructure Failure Frequency","P2: Resoration of Failed Equipment")
+	~	
+	~		|
+
+"P2: Operational Performance Monitoring"  = A FUNCTION OF( "P2: Predictive Maintenance Capability"\
+		)
+	~	
+	~		|
+
+"P2: Predictive Maintenance Capability"  = A FUNCTION OF( "P1: Data Drive Maintenance Budget Planning Adequacy"\
+		,"P2: Preventative Maintenance Funding Availability")
+	~	
+	~		|
+
+"P2: Preventative Maintenance Funding Availability"  = A FUNCTION OF( "P1: CESPT Operations and Maintenance Revenue Adequacy"\
+		,"P1: Data Drive Maintenance Budget Planning Adequacy","P2: Corrective Maintenance Costs"\
+		)
+	~	
+	~		|
+
+"P2: Resoration of Failed Equipment"  = A FUNCTION OF( "P2: Emergency Repair Activity"\
+		)
+	~	
+	~		|
+
+"P3: Executive Oversight Intervention"  = A FUNCTION OF( "P3: Technical Workgroup Escalation Activity"\
+		)
+	~	
+	~		|
+
+"P3: Funding Commitment Fullfillment"  = A FUNCTION OF( "P3: Executive Oversight Intervention"\
+		)
+	~	
+	~		|
+
+"P3: Implementation Barrier/Obstacle Resolution"  = A FUNCTION OF( "P3: Executive Oversight Intervention"\
+		)
+	~	
+	~		|
+
+"P3: Technical Workgroup Effectivenss"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P3: Technical Workgroup Escalation Activity"  = A FUNCTION OF( "P1: Outstanding Minute 328 Projects"\
+		,"P3: Technical Workgroup Effectivenss")
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,68,2
+12,1,0,418,552,382,37,3,7,0,43,-1,1,0,0,0-0-255,0-0-0,Arial|16||0-0-0,0,0,0,0,0,0
+Integrated Infrastructure Reliability and Maintenance Sustainability Causal Loop Model 1
+12,2,0,1947,737,80,40,8,3,0,0,-1,1,0,0,0,0,0,0,0,0
+10,3,"P1: South Bay International Waste Treatment Plant (SBIWTP) Modernization and Expansion",1469,233,107,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,4,"P1: Infrastructure Rehabilitation Effort",1699,699,74,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,5,"P1: Infrastructure Condition",1154,797,65,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,6,4,5,1,0,43,0,0,193,0,-1--1--1,,1|(1430,696)|
+10,7,"P2: Infrastructure Failure Frequency",1124,670,66,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,8,"P2: Corrective Maintenance Costs",810,662,70,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,9,"P2: Operational Availability",1341,551,58,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,10,5,7,1,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(1163,728)|
+1,11,5,9,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+10,12,"P2: Preventative Maintenance Funding Availability",828,877,72,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,13,"P2: Preventative Maintenance Effectiveness",1052,904,76,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,14,8,12,1,0,45,1,1,192,0,128-0-64,|||0-0-0,1|(781,766)|
+1,15,12,13,1,0,43,0,0,192,0,-1--1--1,,1|(915,926)|
+1,16,13,5,1,0,43,0,0,193,0,-1--1--1,,1|(1122,860)|
+10,17,"P3: Technical Workgroup Effectivenss",1460,45,50,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,18,"P1: Gran Vision Tijuana 2020 Update Infrastructure Assessment Completeness",1904,398,104,56,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,19,"P1: Infrastructure Deficiency Visibility",1909,692,71,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,20,"P1: Asset Management Maturity",1773,1004,51,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,21,20,4,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,22,19,20,1,0,43,0,0,192,0,-1--1--1,,1|(1860,850)|
+1,23,18,19,1,0,43,0,0,192,0,-1--1--1,,1|(1926,529)|
+1,24,17,18,1,0,43,0,0,192,0,-1--1--1,,1|(1658,140)|
+10,25,"P1: Data Drive Maintenance Budget Planning Adequacy",1524,1018,76,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,26,20,25,1,0,43,0,0,192,0,-1--1--1,,1|(1673,981)|
+10,27,"P1: CESPT Operations and Maintenance Revenue Adequacy",593,780,78,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,28,"P1: Comision Estatal de Servicios Publicos de Tijuana (CESPT) Financial Needs Visibility",204,782,103,46,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,29,"P2: Emergency Repair Activity",947,560,55,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,30,"P1: Nominal Treatment Capacity",1531,389,72,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,31,"P1: Infrastructure Redundancy",1341,394,65,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,32,"P1: CESPT Rate Study Implementation",290,976,77,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,33,"P1: CESPT Revenue Improvement Measures",392,637,70,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+12,34,0,963,745,84,84,5,7,0,4,-1,1,0,0,0-0-0,128-255-255,|||0-0-0,0,0,0,0,0,0
+R1 - Reactive Maintenance Resource Trap
+10,35,"P1: Identified Rehabilitation Needs",1312,945,77,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,36,5,35,1,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(1216,885)|
+12,37,0,1440,832,80,80,5,7,0,4,-1,1,0,0,0-0-0,0-255-0,|||0-0-0,0,0,0,0,0,0
+B1 - Infrastructure Rehabilitation Response
+10,38,"P3: Implementation Barrier/Obstacle Resolution",1705,284,72,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,39,38,4,1,0,43,0,0,192,0,-1--1--1,,1|(1725,491)|
+10,40,"P2: Predictive Maintenance Capability",1508,1192,51,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,41,25,40,1,0,43,1,0,192,0,-1--1--1,,1|(1498,1128)|
+10,42,"P2: Operational Performance Monitoring",1707,1246,58,36,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,43,40,42,1,0,43,0,0,192,0,-1--1--1,,1|(1611,1261)|
+10,44,"P1: Knowledge of Infrastructure Condition",1833,1160,64,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,45,42,44,1,0,43,0,0,192,0,-1--1--1,,1|(1800,1224)|
+1,46,44,20,1,0,43,0,0,192,0,-1--1--1,,1|(1836,1068)|
+12,47,0,1671,1112,80,80,5,7,0,4,-1,1,0,0,0-0-0,128-255-255,|||0-0-0,0,0,0,0,0,0
+R2 - Asset Management and Operational Learning
+10,48,"P1: Outstanding Minute 328 Projects",665,240,73,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,49,"P3: Technical Workgroup Escalation Activity",865,123,66,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,50,"P3: Executive Oversight Intervention",1284,124,50,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,51,"P3: Funding Commitment Fullfillment",1102,205,52,36,3,3,0,1,-1,1,0,0,255-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,52,48,49,1,0,43,0,0,192,0,-1--1--1,,1|(742,167)|
+1,53,49,50,1,0,43,0,0,192,0,-1--1--1,,1|(1063,81)|
+1,54,50,51,1,0,43,1,0,192,0,-1--1--1,,1|(1218,187)|
+10,55,"P1: Minute 328 Funding Availability",987,319,72,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,56,51,55,1,0,43,0,0,192,0,-1--1--1,,1|(1073,280)|
+10,57,"P1: Minute 328 Project Completion Rate",812,449,70,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,58,55,57,1,0,43,0,0,192,0,-1--1--1,,1|(922,389)|
+1,59,57,48,1,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(712,360)|
+12,60,0,833,263,80,80,4,7,0,4,-1,1,0,0,0-0-0,0-255-0,|||0-0-0,0,0,0,0,0,0
+B2 - Infrastructure Funding and Implementation Response
+10,61,"P1: CESPT Funding Shortfall",513,981,64,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,62,27,61,1,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(570,900)|
+1,63,61,32,1,0,43,1,0,192,0,-1--1--1,,1|(386,1005)|
+1,64,32,28,1,0,43,0,0,192,0,-1--1--1,,1|(207,903)|
+1,65,28,33,1,0,43,0,0,192,0,-1--1--1,,1|(272,687)|
+1,66,33,27,1,0,43,0,0,192,0,-1--1--1,,1|(505,676)|
+12,67,0,390,829,80,80,4,7,0,4,-1,1,0,0,0-0-0,128-255-0,|||0-0-0,0,0,0,0,0,0
+B3 - Financial Sustainability Response
+1,68,50,38,1,0,43,0,0,192,0,-1--1--1,,1|(1514,133)|
+1,69,57,3,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,70,27,12,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,71,3,4,1,0,43,0,0,192,0,-1--1--1,,1|(1675,464)|
+1,72,3,30,1,0,43,0,0,192,0,-1--1--1,,1|(1506,314)|
+10,73,"P1: Effective Treatment Capacity",1531,553,72,26,3,3,0,3,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,74,30,73,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,75,9,73,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,76,3,31,0,0,43,0,0,192,0,-1--1--1,,1|(0,0)|
+1,77,31,9,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,78,7,9,0,0,45,0,1,192,0,128-0-64,|||0-0-0,1|(0,0)|
+1,79,7,29,1,0,43,0,0,192,0,-1--1--1,,1|(1052,562)|
+1,80,29,8,1,0,43,0,0,192,0,-1--1--1,,1|(850,587)|
+10,81,"P2: Resoration of Failed Equipment",1150,468,65,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,82,29,81,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+1,83,81,9,1,0,43,0,0,192,0,-1--1--1,,1|(1250,501)|
+1,84,25,12,1,0,43,1,0,192,0,-1--1--1,,1|(1047,1052)|
+1,85,12,40,1,0,43,1,0,192,0,-1--1--1,,1|(1064,1119)|
+1,86,17,49,1,0,43,1,0,192,0,-1--1--1,,1|(1084,38)|
+10,87,"P1: Rehabilitation Planning Activity",1574,910,65,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,88,35,87,1,0,43,0,0,192,0,-1--1--1,,1|(1445,956)|
+1,89,87,4,1,0,43,0,0,192,0,-1--1--1,,1|(1657,824)|
+1,90,40,13,0,0,43,1,0,192,0,-1--1--1,,1|(0,0)|
+12,91,0,2307,228,237,28,3,7,0,46,-1,1,0,0,0-0-0,128-255-128,Arial|16||0-0-0,0,0,0,0,0,0
+B# = Balancing Loop
+12,92,0,2310,288,239,25,3,7,0,46,-1,1,0,0,0-0-0,128-255-255,Arial|16||0-0-0,0,0,0,0,0,0
+R# = Reinforcing Loop
+12,93,0,2314,360,242,36,3,7,0,46,-1,1,0,0,0-0-0,0-0-255,Arial|16||255-255-255,0,0,0,0,0,0
+P1 = Pillar 1: Reliable Infrastructure Funcing and Rehabilitation of Critical Assets
+12,94,0,2315,444,240,40,3,7,0,46,-1,1,0,0,0-0-0,0-128-0,Arial|16||255-255-255,0,0,0,0,0,0
+P2 = Pillar 2: More Reliable and Moderized Operations and Maintenance Program
+12,95,0,2315,533,238,38,3,7,0,46,-1,1,0,0,0-0-0,255-0-255,Arial|16||255-255-255,0,0,0,0,0,0
+P3 = Pillar 3: Strengthened Governance and Accountability Through a Two-Tier Oversight Structure
+///---\\\
+:L<%^E!@
+5:"P1: South Bay International Waste Treatment Plant (SBIWTP) Modernization and Expansion"
+19:68,0
+24:0
+25:0
+26:0
+23:0
+15:0,0,0,0,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:1
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Vensim Sans|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1

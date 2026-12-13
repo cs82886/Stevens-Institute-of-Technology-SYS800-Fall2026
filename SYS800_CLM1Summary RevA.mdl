@@ -1,0 +1,123 @@
+{UTF-8}
+"P1: Effective Treatment Capacity"  = A FUNCTION OF( "P1: Nominal Treatment Capacity"\
+		,"P2: Operational Availability")
+	~	
+	~		|
+
+"P1: Nominal Treatment Capacity"  = A FUNCTION OF( )
+	~	
+	~		|
+
+"P2: Operational Availability"  = A FUNCTION OF( )
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Month
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Month
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Month [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Month [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,100,2
+12,1,0,161,666,80,80,4,7,0,4,-1,1,0,0,0-0-0,0-255-0,|||0-0-0,0,0,0,0,0,0
+B2 - Infrastructure Funding and Implementation
+12,2,0,208,353,80,40,8,7,1,0,-1,1,0,0,0,0,0,0,0,0
+B1 - Infrastructure Rehabilitation 
+12,3,0,159,340,80,80,5,7,0,4,-1,1,0,0,0-0-0,0-255-0,|||0-0-0,0,0,0,0,0,0
+B1 - Infrastructure Rehabilitation Response
+1,4,1,3,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+12,5,0,510,404,80,80,5,7,0,4,-1,1,0,0,0-0-0,128-255-255,|||0-0-0,0,0,0,0,0,0
+R1 - Reactive Maintenance Resource Trap
+1,6,3,5,1,0,0,0,0,192,0,-1--1--1,,1|(322,402)|
+12,7,0,509,103,80,80,4,7,0,4,-1,1,0,0,0-0-0,0-255-0,|||0-0-0,0,0,0,0,0,0
+B3 - Financial Sustainability Response
+12,8,0,897,351,80,80,5,7,0,4,-1,1,0,0,0-0-0,128-255-255,|||0-0-0,0,0,0,0,0,0
+R2 - Asset Management and Operational Learning
+1,9,8,5,1,0,0,0,0,192,0,-1--1--1,,1|(711,402)|
+1,10,7,5,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+10,11,"P2: Operational Availability",511,631,71,26,3,3,0,1,-1,1,0,0,0-128-0,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,12,"P1: Nominal Treatment Capacity",513,744,72,26,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+10,13,"P1: Effective Treatment Capacity",851,674,112,36,3,3,0,1,-1,1,0,0,0-0-255,0-0-0,|||0-0-0,0,0,0,0,0,0
+1,14,12,13,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,15,11,13,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,16,5,11,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+1,17,1,12,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+12,18,0,544,217,58,28,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Maintenance Funding Availability
+12,19,0,85,508,75,40,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Project Completion and Barrier/Obstacle Resolution
+12,20,0,330,369,80,40,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Infrastructure Condition
+12,21,0,696,378,80,40,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Maintenance Resources and Capabilities
+12,22,0,552,541,64,40,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Failure and Restoration
+1,23,1,11,0,0,0,0,0,192,0,-1--1--1,,1|(0,0)|
+12,24,0,328,622,80,40,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Infrastructure Reliability and Redundancy
+1,25,8,3,1,0,0,0,0,192,0,-1--1--1,,1|(530,270)|
+12,26,0,312,256,80,40,8,7,0,0,-1,1,0,0,0,0,0,0,0,0
+Asset Knowledge and Rehabilitation Planning
+12,27,0,1206,274,202,20,3,7,0,12,-1,1,0,0,0-0-0,0-255-0,|14||255-255-255,0,0,0,0,0,0
+B# = Balancing Loop
+12,28,0,1206,321,202,21,3,7,0,46,-1,1,0,0,0-0-0,128-255-255,Arial|14||0-0-0,0,0,0,0,0,0
+R# = Reinforcing Loop
+12,29,0,1205,371,201,22,3,7,0,43,-1,1,0,0,0-0-255,0-0-0,Arial|14||0-0-0,0,0,0,0,0,0
+P1 = Pillar 1: Reliable Infrastructure Funcing and Rehabilitation of Critical Assets
+12,30,0,1205,422,201,21,3,7,0,43,-1,1,0,0,0-128-0,0-0-0,Arial|14||0-0-0,0,0,0,0,0,0
+P2 = Pillar 2: A More Reliable and Modernized Operations and Maintenance Program
+///---\\\
+:L<%^E!@
+5:"P1: Effective Treatment Capacity"
+19:100,0
+24:0
+25:0
+26:0
+23:0
+15:0,0,0,0,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:1
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Vensim Sans|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1
